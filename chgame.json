@@ -1,0 +1,31 @@
+{
+  "id": "karateka",
+  "title": "KARATEKA",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "The evil warlord Akuma holds the princess Mariko in his clifftop fortress. Alone and unarmed, fight your way past his guards and his eagle to rescue her.\n\nNeeds KARATEKA.DAT in the root of the SD card: it holds the game's pictures.",
+  "genre": "Action",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {
+      "control": "D-pad",
+      "action": "Step back / forward, run (RIGHT, standing); DOWN fight ready, UP stand upright or bow"
+    },
+    {
+      "control": "A",
+      "action": "Kick: with UP high, RIGHT medium, DOWN low"
+    },
+    {
+      "control": "B",
+      "action": "Punch: with UP high, RIGHT medium, DOWN low / the dojo, from the title"
+    },
+    {
+      "control": "SELECT",
+      "action": "The Pokitto's C: skip a fight, leave the dojo"
+    },
+    {
+      "control": "START",
+      "action": "As SELECT (hold 3 s: back to the game menu)"
+    }
+  ]
+}
